@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "Virtual Circuits Lab"
+type: software
+authors:
+  - family-names: Shaik
+    given-names: Fahimuddin
+license: MIT
+repository-code: "https://github.com/fahim6285/virtual-circuits-lab"
+url: "https://fahim6285.github.io/virtual-circuits-lab/"
