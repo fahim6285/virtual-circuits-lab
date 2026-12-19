@@ -1,4 +1,4 @@
-:root{--bg:#f3f6f9;--panel:#fff;--ink:#0f172a;--ink2:#334155;--muted:#64748b;--line:#dde3ea;--accent:#0a6c8a;--accent-d:#07566e;--accent-l:#e3f3f8;--warn:#b45309;--warn-l:#fef3c7;--bad:#b91c1c;--bad-l:#fee2e2;--ok:#15803d;--ok-l:#dcfce7;--l1:#0a6c8a;--l2:#7c3aed;--l3:#c2410c;--l4:#047857;--r:10px;--sh:0 1px 2px rgba(15,23,42,.06),0 4px 14px rgba(15,23,42,.06);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink)}
+:root{--bg:#f3f6f9;--panel:#fff;--ink:#0f172a;--ink2:#334155;--muted:#64748b;--line:#dde3ea;--accent:#0a6c8a;--accent-d:#07566e;--accent-l:#e3f3f8;--warn:#b45309;--warn-l:#fef3c7;--bad:#b91c1c;--bad-l:#fee2e2;--ok:#15803d;--ok-l:#dcfce7;--l1:#0a6c8a;--l2:#8a6a00;--l3:#c2410c;--l4:#047857;--r:10px;--sh:0 1px 2px rgba(15,23,42,.06),0 4px 14px rgba(15,23,42,.06);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink)}
 *{box-sizing:border-box}html,body{height:100%;margin:0}body{background:var(--bg);font-size:14px;line-height:1.45;overflow:hidden}
 #app{height:100vh;display:flex;flex-direction:column;min-height:0}
 h1,h2,h3,h4{margin:0 0 .4em;line-height:1.2}h1{font-size:26px}h2{font-size:20px}h3{font-size:16px}h4{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}p{margin:.4em 0}
@@ -109,12 +109,12 @@ a.btn{text-decoration:none}a.btn.primary{color:#fff}
 .cdiag svg{width:100%;height:auto;max-height:420px}
 
 /* ===== identity: printed circuit board / FR-4 bench ===== */
-:root{--bg:#ece7d4;--panel:#fbf8ee;--ink:#10261d;--ink2:#2b4237;--muted:#5f7066;--line:#cfc8ad;--accent:#146b3a;--accent-d:#0f5a30;--accent-l:#dcebd9;--gold:#c9971a;--mask:#0f3d2e;--l1:#146b3a;--l2:#7a3c9c;--l3:#b5541c;--l4:#1f5e8c;--r:2px;--sh:0 0 0 1px rgba(16,38,29,.06),3px 3px 0 rgba(16,38,29,.10);font-family:"PT Sans",system-ui,sans-serif}
-body{background:var(--bg) radial-gradient(circle,rgba(201,151,26,.28) 1.2px,transparent 1.6px) 0 0/22px 22px}
+:root{--bg:#ece7d4;--panel:#fbf8ee;--ink:#10261d;--ink2:#2b4237;--muted:#5f7066;--line:#cfc8ad;--accent:#146b3a;--accent-d:#0f5a30;--accent-l:#dcebd9;--gold:#c9971a;--mask:#0f3d2e;--l1:#146b3a;--l2:#8a6a00;--l3:#b5541c;--l4:#1f5e8c;--r:2px;--sh:0 0 0 1px rgba(16,38,29,.06),3px 3px 0 rgba(16,38,29,.10);font-family:"PT Sans",system-ui,sans-serif}
+body{background:var(--bg)}
 h1,h2,h3,.nav .brand,.labhead h2,.wb-title b,.xcard h3,.hero h1{font-family:"Exo 2",sans-serif;letter-spacing:.01em}
 h1{font-weight:800}h4{font-family:"Exo 2",sans-serif;color:var(--accent);letter-spacing:.12em}
 code,pre,kbd,.mono,.lcd{font-family:"Ubuntu Mono",ui-monospace,monospace}
-.nav{background:var(--mask);height:58px;border-bottom:3px solid var(--gold);background-image:linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:28px 100%}
+.nav{background:var(--mask);height:58px;border-bottom:3px solid var(--gold)}
 .nav .brand{color:#f7f3e3;text-transform:uppercase;font-weight:800;letter-spacing:.08em}
 .brand svg{filter:none}
 .nav a.nl{color:#d8e6dc;border-radius:0;border-bottom:3px solid transparent;margin-bottom:-3px;padding:10px 12px;font-family:"Exo 2",sans-serif;text-transform:uppercase;font-size:12.5px;letter-spacing:.06em}
@@ -122,7 +122,7 @@ code,pre,kbd,.mono,.lcd{font-family:"Ubuntu Mono",ui-monospace,monospace}
 .nav a.nl.on{background:transparent;color:#fff;border-bottom-color:#fff}
 .who{border-radius:2px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18)}
 .hero{background:var(--mask);border-radius:2px;border:2px solid var(--gold);box-shadow:6px 6px 0 rgba(15,61,46,.25)}
-.hero:after{background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(201,151,26,.20) 46px 48px),repeating-linear-gradient(0deg,transparent 0 46px,rgba(201,151,26,.12) 46px 48px)}
+.hero:after{display:none}
 .card,.xcard,.labtab,.btn,.seg,input[type=text],input[type=number],input[type=search],select,textarea{border-radius:2px}
 .card{border:1px solid var(--line);border-left:4px solid var(--accent)}
 .xcard{background:var(--panel);border:1px solid var(--line);box-shadow:var(--sh)}
@@ -143,3 +143,5 @@ code,pre,kbd,.mono,.lcd{font-family:"Ubuntu Mono",ui-monospace,monospace}
 .gdot{fill:#c8bb8a}
 .lcd{border-radius:2px}
 *:focus-visible{outline:2px solid var(--gold)!important;outline-offset:1px}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
