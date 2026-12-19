@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 const UI = window.UI, h = UI.h, esc = UI.esc, S = UI.Store;
-const LABS = { 1: { name: 'Laboratory 1', sub: 'Electrical fundamentals, measurements and machines', color: 'var(--l1)', hex: '#0a6c8a' }, 2: { name: 'Laboratory 2', sub: 'Semiconductor devices and basic electronic circuits', color: 'var(--l2)', hex: '#7c3aed' }, 3: { name: 'Laboratory 3', sub: 'Analog amplifiers, oscillators and wave-shaping', color: 'var(--l3)', hex: '#c2410c' }, 4: { name: 'Laboratory 4', sub: 'Op-amps, timers, filters and linear ICs', color: 'var(--l4)', hex: '#047857' } };
+const LABS = { 1: { name: 'Laboratory 1', sub: 'Electrical fundamentals, measurements and machines', color: 'var(--l1)', hex: '#0a6c8a' }, 2: { name: 'Laboratory 2', sub: 'Semiconductor devices and basic electronic circuits', color: 'var(--l2)', hex: '#8a6a00' }, 3: { name: 'Laboratory 3', sub: 'Analog amplifiers, oscillators and wave-shaping', color: 'var(--l3)', hex: '#c2410c' }, 4: { name: 'Laboratory 4', sub: 'Op-amps, timers, filters and linear ICs', color: 'var(--l4)', hex: '#047857' } };
 UI.LABS = LABS; UI.routes = {}; UI.me = () => UI.USERS[0];
 UI.go = (name) => { if (location.hash === '#' + name) UI.render(); else location.hash = '#' + name; };
 const pageEl = () => UI.$('#page');
